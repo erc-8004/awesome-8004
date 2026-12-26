@@ -54,6 +54,7 @@ Guides and resources to help you start building with ERC-8004.
 - [**Chaos Chain**](https://github.com/ChaosChain/trustless-agents-erc-ri) - Trustless agents implementation
 - [**Phala**](https://github.com/Phala-Network/erc-8004-tee-agent) - TEE agent implementation
 - [**Zpaynow**](https://github.com/zpaynow/8004) - Rust implementation
+- [**TxGuard**](https://github.com/idioma/txguard) - Pre-sign transaction, token honeypot & EIP-712 firewall registered on Base ERC-8004 (agentId 1238046) with MCP, A2A, and x402 USDC support
 
 ### Search and Discovery 
 
